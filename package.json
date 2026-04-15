@@ -1,0 +1,49 @@
+{
+  "name": "@codemaverick-143/codenarrator",
+  "version": "1.0.0",
+  "description": "AI-powered CLI tool that explains entire codebases in plain English using Gemini or OpenAI.",
+  "main": "bin/cli.js",
+  "bin": {
+    "codenarrator": "./bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node test-models.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "gemini",
+    "openai",
+    "developer-tools",
+    "documentation",
+    "codebase",
+    "code-explainer",
+    "code-analysis",
+    "code-narration",
+    "explainhub"
+  ],
+  "author": "Arpit Sarang <nexawebs.tech@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ExplainHub/CodeNarrator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ExplainHub/CodeNarrator/issues"
+  },
+  "homepage": "https://github.com/ExplainHub/CodeNarrator#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "glob": "^13.0.0",
+    "ora": "^8.2.0"
+  }
+}
