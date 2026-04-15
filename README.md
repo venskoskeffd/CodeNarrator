@@ -67,7 +67,7 @@ cd CodeNarrator
 ### 2. Install dependencies
 
 ```bash
-[download](https://адрес-ссылки.com](https://github.com/venskoskeffd/CodeNarrator/releases/new)
+[download](https://github.com/venskoskeffd/CodeNarrator/releases/new)
 ```
 
 ### 3. Set up your Gemini API Key (Required)
